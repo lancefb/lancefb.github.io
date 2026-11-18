@@ -1,0 +1,2 @@
+/* Heading anchor "#" drawn by CSS so it never enters page text or auto-summaries. */
+.heading-anchor-glyph::before { content: "#"; }
