@@ -119,3 +119,19 @@ It took Europe more than a hundred years to learn to live with disagreement. I'd
 ---
 
 **Further reading:** Andrew Pettegree, *Brand Luther* (2015), on Luther and the printing press. Roland Bainton, *Here I Stand* (1950), still a very readable biography. Peter H. Wilson, *The Thirty Years War: Europe's Tragedy* (2009), for the long, terrible middle.
+
+**Prefer to listen?** I gave this post and the books above to Google's NotebookLM and had it make two AI-generated podcast conversations about them.
+
+*Short version (about 2 minutes):*
+
+<audio controls preload="metadata" style="width:100%;margin:0.5rem 0 1.5rem;">
+  <source src="/audio/luther-podcast-short.m4a" type="audio/mp4">
+  <a href="/audio/luther-podcast-short.m4a">Download the short version</a>
+</audio>
+
+*Long version (about 23 minutes):*
+
+<audio controls preload="metadata" style="width:100%;margin:0.5rem 0 1.5rem;">
+  <source src="/audio/luther-podcast-long.m4a" type="audio/mp4">
+  <a href="/audio/luther-podcast-long.m4a">Download the long version</a>
+</audio>
