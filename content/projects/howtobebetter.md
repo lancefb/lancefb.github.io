@@ -26,7 +26,7 @@ Not productivity hacks. Personal growth.
 
 ## What It Is
 
-A weekly newsletter about using AI for personal growth — not productivity hacks, but actual *becoming*.
+An occasional newsletter about using AI for personal growth — not productivity hacks, but actual *becoming*.
 
 More patient. More curious. A better listener, thinker, parent, citizen. The question I keep coming back to isn't what AI can do — it's what it can help you *be*.
 
@@ -36,7 +36,7 @@ Each issue explores that question from a practical angle: experiments, reflectio
 
 **[Join the newsletter at howtobebetter.ai &rarr;](https://howtobebetter.ai)**
 
-One email a week. No hype. Unsubscribe anytime.
+An occasional email. No hype. Unsubscribe anytime.
 
 [![](/images/howtobebetter-2.webp)](/images/howtobebetter-2.webp)
 
