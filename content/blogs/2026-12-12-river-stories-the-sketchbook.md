@@ -51,7 +51,7 @@ I've loved animation my whole life, and I've loved the history of the Old West r
 
 So I'm making a series. I'm calling it **River Stories**. Each episode is a short animated film built out of Sam's pages: the pencil lines drawing themselves, the watercolor washing in, and Joseph telling the stories the way he heard them from his father. When he gets to a line Sam wrote down, you'll hear Sam say it himself. Eldridge shows up too, dry and quiet, with a French accent and not many words to spare.
 
-The first episodes follow Sam from the day he walks onto the St. Louis levee to the morning he and Eldridge push their first flatboat out into the current. Each one will get its own post here, with the film embedded and a few notes about the history behind it.
+The first episodes follow Sam from the day he leaves the family farm and makes his way to St. Louis, a place he'd only heard talk of, to the morning he and Eldridge push their first flatboat out into the current. Each one will get its own post here, with the film embedded and a few notes about the history behind it.
 
 ## What a drawer can hold
 
