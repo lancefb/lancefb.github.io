@@ -1,5 +1,5 @@
 ---
-title: "River Stories: The Sketchbook in the Drawer"
+title: "River Stories, Episode 1: The Sketchbook in the Drawer"
 date: 2026-12-12
 draft: false
 tags: ["River Stories", "Family", "Missouri River", "Animation"]
@@ -59,7 +59,7 @@ I keep thinking about how close that book came to getting boxed up with the line
 
 Sam was seventeen when he left home. He wanted to see the country, and he did. Almost two hundred years later, I get to go with him.
 
-The first episode is coming soon.
+The next episode is coming soon.
 
 ---
 
