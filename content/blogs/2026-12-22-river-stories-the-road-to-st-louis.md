@@ -57,7 +57,7 @@ And yet I have a feeling I’d know that sound if I heard it again.
 
 ## The first sight of St. Louis
 
-I’ve spent years looking at pictures of the boats on the Missouri River. In fact, when I first started thinking about making these little films, I was in quite a hurry to get Sam down to the levee and onto a boat.
+I’ve spent some time looking at pictures of the boats on the Missouri River. In fact, when I first started thinking about making these little films, I was in quite a hurry to get Sam down to the levee and onto a boat.
 
 Sam was in a hurry to get there, too. Then he got up on the rise above town and stopped to draw the whole place.
 
