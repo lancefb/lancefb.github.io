@@ -59,7 +59,7 @@ I keep thinking about how close that book came to getting boxed up with the line
 
 Sam was seventeen when he left home. He wanted to see the country, and he did. Almost two hundred years later, I get to go with him.
 
-The next episode is coming soon.
+Next: [Episode 2, The Road to St. Louis](/blogs/2026-12-22-river-stories-the-road-to-st-louis/).
 
 ---
 
