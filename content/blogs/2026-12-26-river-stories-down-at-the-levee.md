@@ -89,6 +89,8 @@ I went back and read that sentence a couple of times. Then I got to thinking abo
 
 Where in the world was she going to send it?
 
+Next: [Episode 4, Up the Missouri](/blogs/2026-12-30-river-stories-up-the-missouri/).
+
 ---
 
 *A note on what’s real*
