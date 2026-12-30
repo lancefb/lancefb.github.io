@@ -72,6 +72,8 @@ He waits.
 
 Sam could have left that out. I’m glad he didn’t.
 
+Next: [Episode 3, Down at the Levee](/blogs/2026-12-26-river-stories-down-at-the-levee/).
+
 ---
 
 *A note on what’s real*
