@@ -15,7 +15,9 @@ I woke up. I fed the animals. I made my coffee.
 
 The animals had no comment on the year.
 
-There's a treadmill here that I may get on, and I may not. Later I might warm up the car and take my laptop down to the cafe for a latte. Tonight I'm playing music with friends at the wine bar, to bring in the new year. I keep reminding myself of that, the way you pat your pocket for the keys.
+There's a treadmill here that I may get on, and I may or may not have a cold shower. I'm talking *very* cold. It's kind of a 60-40 thing. Some mornings I can't quite face it. But I usually get in anyway, because I always feel better afterwards.
+
+Later I might warm up the car and take my laptop down to the cafe for a latte. Tonight I'm playing music with friends at the wine bar, to bring in the new year. I keep reminding myself of that, the way you pat your pocket for the keys.
 
 That's about it.
 
